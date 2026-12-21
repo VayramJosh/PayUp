@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payup"
+version = "1.0.0"
+description = "Split a bill with tip across a group"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.gui-scripts]
+payup = "payup.app:main"
+
+[tool.setuptools]
+packages = ["payup"]
